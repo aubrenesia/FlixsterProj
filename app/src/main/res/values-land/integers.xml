@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- In landscape mode there's more horizontal room, so show the full
+         movie description instead of truncating it. A generously high line
+         count effectively means "no limit" for any real overview text. -->
+    <integer name="movie_description_max_lines">100</integer>
+</resources>

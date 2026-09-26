@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- In portrait mode, truncate the description to a few lines so the
+         single-column list stays scannable. -->
+    <integer name="movie_description_max_lines">4</integer>
+</resources>

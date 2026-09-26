@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!--
+        The layoutManager is set programmatically in MoviesFragment using a
+        LinearLayoutManager, so there's always a single movie per row in both
+        portrait and landscape. It's the description's max line count
+        (R.integer.movie_description_max_lines, see res/values and
+        res/values-land) that adapts to orientation instead, showing the
+        full description once there's more horizontal room in landscape.
+    -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:padding="4dp"
+        tools:context=".MoviesFragment"
+        tools:listitem="@layout/item_movie" />
+
+    <androidx.core.widget.ContentLoadingProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:theme="@style/Widget.AppCompat.ProgressBar" />
+</FrameLayout>

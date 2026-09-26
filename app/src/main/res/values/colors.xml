@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Flixster+ cinematic color palette -->
+    <color name="colorPrimary">#E50914</color>
+    <color name="colorPrimaryDark">#B0060F</color>
+    <color name="colorAccent">#FFC107</color>
+    <color name="colorBackground">#141414</color>
+    <color name="colorCard">#1F1F1F</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B3B3B3</color>
+    <color name="colorDivider">#2A2A2A</color>
+</resources>
